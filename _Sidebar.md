@@ -7,6 +7,7 @@
 - [What is a *feature* ?](Basics#what-is-a-feature-)
 - [File Organization](Basics#file-organization)
 - [The Flake Parts Framework](Basics#the-flake-parts-framework)
+
 [Design Patterns for Dendritic Aspects](Dendritic_Aspects#design-patterns-for-dendritic-aspects)
 - [***Simple Aspect***](Dendritic_Aspects#simple-aspect)
 - [***Multi Context Aspect***](Dendritic_Aspects#multi-context-aspect)
@@ -17,7 +18,9 @@
 - [***Factory Aspect***](Dendritic_Aspects#factory-aspect)
 - [Applying and Selecting Aspect Patterns](Dendritic_Aspects#applying-and-selecting-aspect-patterns)
 - [Bringing it all together](Dendritic_Aspects#bringing-it-all-together)
+
 [Comprehensive Example](Comprehensive_Example#comprehensive-example)
+
 [Acknowledgement and additional information](Acknowledgement_and_additional_information#acknowledgement-and-additional-information)
 - [Dendritic Pattern](Acknowledgement_and_additional_information#dendritic-pattern)
 - [Flake-Parts](Acknowledgement_and_additional_information#flake-parts)
