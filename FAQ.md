@@ -24,7 +24,7 @@
 > **Dendritic Pattern is a <ins>software design pattern</ins>.**
 
 **Quote from [Wikipedia](https://en.wikipedia.org/wiki/Software_design_pattern)** 
->A software design pattern describes a reusable solution to a commonly needed behavior in software. A design pattern is not a rigid structure to be copied directly into source code. Rather, it is a description of and a template for solving a particular type of problem that can be used in many different contexts, including different programming languages and computing platforms. Design patterns can be viewed as formalized best practices that the programmer may use to solve common problems when designing software.
+>A <ins>software design pattern</ins> describes a reusable solution to a commonly needed behavior in software. A design pattern is not a rigid structure to be copied directly into source code. Rather, it is a description of and a template for solving a particular type of problem that can be used in many different contexts, including different programming languages and computing platforms. Design patterns can be viewed as formalized best practices that the programmer may use to solve common problems when designing software.
 
 In essence, it defines a _way of doing_ things. It is not a NIX library nor a framework.
 

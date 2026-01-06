@@ -4,6 +4,8 @@ This chapter offers a concise introduction to the [Dendritic Pattern](https://gi
 
 The Dendritic Pattern facilitates a design approach that encapsulates features and provides them to various recipients. It represents a fundamental shift in thinking, akin to [flipping the Configuration Matrix](https://not-a-number.io/2025/refactoring-my-infrastructure-as-code-configurations/#flipping-the-configuration-matrix). Although this seemingly minor change may initially seem challenging to comprehend, its significant positive impact becomes evident as soon as you practically engage with the pattern and implement straightforward solutions to your design challenges. A comprehensive summary of the pattern's extensive advantages can be found in this excellent [Dendritic Nix Summary by Vic](https://vic.github.io/dendrix/Dendritic.html).
 
+For general questions about the Dendritic Pattern, refer to the [FAQ](FAQ.md) section.
+
 ## Libraries
 
 The **Dendritic Pattern**'s shift in mindset is independent of specific frameworks and libraries. While other methods exist, the Flake Parts Framework offers a highly recommended generic toolset that perfectly suits the purpose of creating a Dendritic code structure.
