@@ -1,1 +1,1 @@
-[Table of Contents](https://github.com/Doc-Steve/dendritic-design-with-flake-parts/wiki/Home#contents)
+[Table of Contents](Home#contents)

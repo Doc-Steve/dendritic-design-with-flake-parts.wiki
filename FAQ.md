@@ -32,7 +32,7 @@ The pattern contains two main principles:
 - Top-level modules: everything is constructed from top-level modules, which define lower-level modules.
 - Features: code is bundled into features, which serve as the building blocks for structuring the code.
 
-It's perfectly acceptable if you don't grasp the meaning of this immediately. A more detailed explanation is necessary (refer to the [guide](/Home#contents) ). However, once you comprehend these two principles, the application of the pattern in your code becomes effortless. It's simply that you approach things differently now.
+It's perfectly acceptable if you don't grasp the meaning of this immediately. A more detailed explanation is necessary (see the [guide](Home#contents) ). However, once you comprehend these two principles, the application of the pattern in your code becomes effortless. It's simply that you approach things differently now.
 
 The Dendritic Pattern's strength lies in its use of very simple and generic rules that yield several significant benefits when adhered to. These benefits are implicit and naturally arise from using the pattern; you don't have to take any additional actions. Utilizing the pattern simplifies many design challenges that you may have encountered before.
 

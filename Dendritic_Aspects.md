@@ -567,7 +567,7 @@ flake.nixosConfigurations = inputs.self.lib.mkNixos "x86_64-linux" "linux-deskto
 That’s all! The NixOS configuration can be used!
 
 ---
-[<< Previous Chapter](Basics#basics-for-usage-of-the-dendritic-pattern) | [Table of Contents](https://github.com/Doc-Steve/dendritic-design-with-flake-parts/wiki/Home#contents) | [Next Chapter >>](Comprehensive_Example#comprehensive-example)
+[<< Previous Chapter](Basics#basics-for-usage-of-the-dendritic-pattern) | [Table of Contents](Home#contents) | [Next Chapter >>](Comprehensive_Example#comprehensive-example)
 
 Quick access:
 - [Basics for usage of the Dendritic Pattern](Basics#basics-for-usage-of-the-dendritic-pattern)
