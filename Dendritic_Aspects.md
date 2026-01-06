@@ -565,12 +565,3 @@ flake.nixosConfigurations = inputs.self.lib.mkNixos "x86_64-linux" "linux-deskto
 > See chapter [The Flake Parts Framework](Basics#the-flake-parts-framework) for details about the self defined function we use here.
 
 That’s all! The NixOS configuration can be used!
-
----
-[<< Previous Chapter](Basics#basics-for-usage-of-the-dendritic-pattern) | [Table of Contents](Home#contents) | [Next Chapter >>](Comprehensive_Example#comprehensive-example)
-
-Quick access:
-- [Basics for usage of the Dendritic Pattern](Basics#basics-for-usage-of-the-dendritic-pattern)
-- [Design Patterns for Dendritic Aspects](#design-patterns-for-dendritic-aspects)
-- [Comprehensive Example](Comprehensive_Example#comprehensive-example)
-- [Acknowledgement and additional information](Acknowledgement_and_additional_information#acknowledgement-and-additional-information)

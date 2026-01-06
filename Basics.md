@@ -216,12 +216,3 @@ When creating configurations (in our biolerplate parts), we need a few lines of 
   };
 ```
 Now, we have all the necessary components ready to construct our configurations out of features using `aspect` modules as the building blocks.
-
----
-[Table of Contents](/Home#contents) | [Next Chapter >>](Dendritic_Aspects#design-patterns-for-dendritic-aspects)
-
-Quick access:
-- [Basics for usage of the Dendritic Pattern](Basics#basics-for-usage-of-the-dendritic-pattern)
-- [Design Patterns for Dendritic Aspects](Dendritic_Aspects#design-patterns-for-dendritic-aspects)
-- [Comprehensive Example](Comprehensive_Example#comprehensive-example)
-- [Acknowledgement and additional information](Acknowledgement_and_additional_information#acknowledgement-and-additional-information)
