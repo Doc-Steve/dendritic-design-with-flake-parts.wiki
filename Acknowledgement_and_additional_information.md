@@ -42,7 +42,7 @@ and you'll often find implementations that can be used for a Dendritic setup.
 [mightyiam/infra](https://github.com/mightyiam/infra)
 
 ---
-[<< Previous Chapter](Comprehensive_Example#comprehensive-example) | [Table of Contents](/Home#contents)
+[<< Previous Chapter](Comprehensive_Example#comprehensive-example) | [Table of Contents](https://github.com/Doc-Steve/dendritic-design-with-flake-parts/wiki/Home#contents)
 
 Quick access:
 - [Basics for usage of the Dendritic Pattern](Basics#basics-for-usage-of-the-dendritic-pattern)
