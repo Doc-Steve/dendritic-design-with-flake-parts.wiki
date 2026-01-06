@@ -42,10 +42,10 @@ and you'll often find implementations that can be used for a Dendritic setup.
 [mightyiam/infra](https://github.com/mightyiam/infra)
 
 ---
-[<< Previous Chapter](Comprehensive_Example.md#comprehensive-example) | [Table of Contents](/Home.md#contents)
+[<< Previous Chapter](Comprehensive_Example#comprehensive-example) | [Table of Contents](/Home#contents)
 
 Quick access:
-- [Basics for usage of the Dendritic Pattern](Basics.md#basics-for-usage-of-the-dendritic-pattern)
-- [Design Patterns for Dendritic Aspects](Dendritic_Aspects.md#design-patterns-for-dendritic-aspects)
-- [Comprehensive Example](Comprehensive_Example.md#comprehensive-example)
+- [Basics for usage of the Dendritic Pattern](Basics#basics-for-usage-of-the-dendritic-pattern)
+- [Design Patterns for Dendritic Aspects](Dendritic_Aspects#design-patterns-for-dendritic-aspects)
+- [Comprehensive Example](Comprehensive_Example#comprehensive-example)
 - [Acknowledgement and additional information](#acknowledgement-and-additional-information)

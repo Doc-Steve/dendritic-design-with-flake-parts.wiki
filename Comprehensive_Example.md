@@ -86,10 +86,10 @@ Now, it's your turn to try it out. Enjoy exploring the Dendritic Pattern!
 If you find this guide helpful, please leave me a star.
 
 ---
-[<< Previous Chapter](Dendritic_Aspects.md#design-patterns-for-dendritic-aspects) | [Table of Contents](/Home.md#contents) | [Next Chapter >>](Acknowledgement_and_additional_information.md#acknowledgement-and-additional-information)
+[<< Previous Chapter](Dendritic_Aspects#design-patterns-for-dendritic-aspects) | [Table of Contents](/Home#contents) | [Next Chapter >>](Acknowledgement_and_additional_information#acknowledgement-and-additional-information)
 
 Quick access:
-- [Basics for usage of the Dendritic Pattern](Basics.md#basics-for-usage-of-the-dendritic-pattern)
-- [Design Patterns for Dendritic Aspects](Dendritic_Aspects.md#design-patterns-for-dendritic-aspects)
+- [Basics for usage of the Dendritic Pattern](Basics#basics-for-usage-of-the-dendritic-pattern)
+- [Design Patterns for Dendritic Aspects](Dendritic_Aspects#design-patterns-for-dendritic-aspects)
 - [Comprehensive Example](#comprehensive-example)
-- [Acknowledgement and additional information](Acknowledgement_and_additional_information.md#acknowledgement-and-additional-information)
+- [Acknowledgement and additional information](Acknowledgement_and_additional_information#acknowledgement-and-additional-information)

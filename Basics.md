@@ -63,7 +63,7 @@ flowchart BT
     A -->|used as element of| E("featureY")
 ```
 
-Why is this concept so different from your usual approach? All your feature-related settings are consolidated, but still organized into separate blocks for different contexts. This makes it easy to make code changes and fix bugs. Managing side effects becomes much simpler. Adding new ideas to your configuration is now a breeze when you understand how to use features for specific purposes. This is the main focus of this guide (refer to chapter [Design Patterns for Dendritic Aspects](guide/Dendritic_Aspects.md#design-patterns-for-dendritic-aspects)). Adding or removing a specific feature to something else (e.g., any of your hosts, regardless of operating system type) often becomes a single line of code. Adding new configuration contexts like Darwin is simply adding the missing configuration to your feature in separate blocks without any code dependencies.
+Why is this concept so different from your usual approach? All your feature-related settings are consolidated, but still organized into separate blocks for different contexts. This makes it easy to make code changes and fix bugs. Managing side effects becomes much simpler. Adding new ideas to your configuration is now a breeze when you understand how to use features for specific purposes. This is the main focus of this guide (refer to chapter [Design Patterns for Dendritic Aspects](guide/Dendritic_Aspects#design-patterns-for-dendritic-aspects)). Adding or removing a specific feature to something else (e.g., any of your hosts, regardless of operating system type) often becomes a single line of code. Adding new configuration contexts like Darwin is simply adding the missing configuration to your feature in separate blocks without any code dependencies.
    
 When defining *features*, you can customize the granularity and abstraction level to suit your preferences. 
 
@@ -216,10 +216,10 @@ When creating configurations (in our biolerplate parts), we need a few lines of 
 Now, we have all the necessary components ready to construct our configurations out of features using `aspect` modules as the building blocks.
 
 ---
-[Table of Contents](/README.md#contents) | [Next Chapter >>](Dendritic_Aspects.md#design-patterns-for-dendritic-aspects)
+[Table of Contents](/Home#contents) | [Next Chapter >>](Dendritic_Aspects#design-patterns-for-dendritic-aspects)
 
 Quick access:
-- [Basics for usage of the Dendritic Pattern](Basics.md#basics-for-usage-of-the-dendritic-pattern)
-- [Design Patterns for Dendritic Aspects](Dendritic_Aspects.md#design-patterns-for-dendritic-aspects)
-- [Comprehensive Example](Comprehensive_Example.md#comprehensive-example)
-- [Acknowledgement and additional information](Acknowledgement_and_additional_information.md#acknowledgement-and-additional-information)
+- [Basics for usage of the Dendritic Pattern](Basics#basics-for-usage-of-the-dendritic-pattern)
+- [Design Patterns for Dendritic Aspects](Dendritic_Aspects#design-patterns-for-dendritic-aspects)
+- [Comprehensive Example](Comprehensive_Example#comprehensive-example)
+- [Acknowledgement and additional information](Acknowledgement_and_additional_information#acknowledgement-and-additional-information)

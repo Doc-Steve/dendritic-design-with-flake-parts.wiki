@@ -4,7 +4,7 @@ With the Dendritic Pattern, everything is built out of ***features***, but it do
 
 While creating my own features, I noticed that their construction and usage differ, yet certain recurring patterns emerged. In the following chapter, I'll demonstrate the application of the Dendritic Pattern for recurring design scenarios. Since this guide is based on using the Flake Parts `flake.modules`, we'll define the patterns for use of `aspects`.
 
-The abstract design concepts will be explained with examples in code snippets that focus on a specific aspect. These examples demonstrate how each pattern can be **designed and structured**, emphasizing *code structure*. To minimize distractions, the configuration parts for each `aspect` (e.g., how a desktop manager like `gnome` is configured) are kept minimal, merely indicating their location and not complete for real-world usage. The provided examples should just help you understand the structural pattern and effortlessly identify similar use cases within your code. The same applies to the [Comprehensive Example](Acknowledgement_and_additional_information.md#comprehensive-example) chapter.
+The abstract design concepts will be explained with examples in code snippets that focus on a specific aspect. These examples demonstrate how each pattern can be **designed and structured**, emphasizing *code structure*. To minimize distractions, the configuration parts for each `aspect` (e.g., how a desktop manager like `gnome` is configured) are kept minimal, merely indicating their location and not complete for real-world usage. The provided examples should just help you understand the structural pattern and effortlessly identify similar use cases within your code. The same applies to the [Comprehensive Example](Acknowledgement_and_additional_information#comprehensive-example) chapter.
 
 > [!NOTE]
 > It's crucial to remember that this collection is not exhaustive. The patterns presented here are not rigid rules that must be followed verbatim; they are suggestions for design decisions.
@@ -562,15 +562,15 @@ flake.nixosConfigurations = inputs.self.lib.mkNixos "x86_64-linux" "linux-deskto
 ```
 
 > [!NOTE]
-> See chapter [The Flake Parts Framework](Basics.md#the-flake-parts-framework) for details about the self defined function we use here.
+> See chapter [The Flake Parts Framework](Basics#the-flake-parts-framework) for details about the self defined function we use here.
 
 That’s all! The NixOS configuration can be used!
 
 ---
-[<< Previous Chapter](Basics.md#basics-for-usage-of-the-dendritic-pattern) | [Table of Contents](/Home.md#contents) | [Next Chapter >>](Comprehensive_Example.md#comprehensive-example)
+[<< Previous Chapter](Basics#basics-for-usage-of-the-dendritic-pattern) | [Table of Contents](/Home#contents) | [Next Chapter >>](Comprehensive_Example#comprehensive-example)
 
 Quick access:
-- [Basics for usage of the Dendritic Pattern](Basics.md#basics-for-usage-of-the-dendritic-pattern)
+- [Basics for usage of the Dendritic Pattern](Basics#basics-for-usage-of-the-dendritic-pattern)
 - [Design Patterns for Dendritic Aspects](#design-patterns-for-dendritic-aspects)
-- [Comprehensive Example](Comprehensive_Example.md#comprehensive-example)
-- [Acknowledgement and additional information](Acknowledgement_and_additional_information.md#acknowledgement-and-additional-information)
+- [Comprehensive Example](Comprehensive_Example#comprehensive-example)
+- [Acknowledgement and additional information](Acknowledgement_and_additional_information#acknowledgement-and-additional-information)
