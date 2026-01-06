@@ -11,12 +11,12 @@
 
 <h3 align="center"> A guide on how to structure your Nix code with Flake Parts using the Dendritic Pattern </h3>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/catppuccin/catppuccin/main/assets/palette/macchiato.png" width="400" />
+  <img src="line2.png" width="600" height="5" />
 </p>
 
 # Contents
 
-- [Introduction at README.md](../blob/master/README.md)
+- [Introduction at README.md](../blob/master/README.md)<img align="right" height="200" src="blocks.png">
 
 - [Basics for usage of the Dendritic Pattern](Basics#basics-for-usage-of-the-dendritic-pattern)
   - [Libraries](Basics#libraries)
