@@ -24,7 +24,7 @@ The comprehensive example has this structure:
     │       ├── 'determinate [D]'
     │       ├── 'home-manager [ND]'
     │       ├── 'homebrew [D]'
-    │       ├── 'impermanence [NDn]'
+    │       ├── 'impermanence [N]'
     │       └── 'secrets [NDnd]'
     ├── programs
     │   ├── 'browser [nd]'
@@ -75,7 +75,7 @@ Let's have a look at some details:
 - The user `bob` is created using the `user factory aspect function`, which is located in the `factory` directory. The `factory aspect function` files include documentation in their names, which also lists the `<classes>` of the aspects they create.
 - The `homeserver` utilizes the `DRY aspects` for its network interface in `network.nix`, which are defined in `system/network`.
 - Integrating a new Nix library becomes a breeze, as demonstrated in the `nix/tools` examples. Generate the feature, define all necessary parameters, and seamlessly insert it into the default classes. This approach eliminates the need for modifications to an increasingly complex and fragile `flake.nix` and other module files. Our `flake.nix` is automatically generated from our features and primarily consists of input definitions and a single line to import all feature modules.
-- Sometimes, special effort is needed for Nix tools that are only compatible with a specific environment, like the `impermanence` tool, which is only available on NixOS. Since it's used in the code of many features and we want to reuse the same code for Darwin, this becomes a problem. Initially, I used a design approach involving conditional `collector aspects`. While this design is clean, it required significant additional effort to implement the conditions. So, I opted for a simpler approach by defining dummy attributes specifically for the Darwin Home-Manager environment.
+- Sometimes, special effort is needed for Nix tools that are only compatible with a specific environment, like the `Impermanence` tool, which is only available on NixOS. Since Impermanence options are utilized in the code of numerous Home-Manager modules, and we intend to reuse the same code for Darwin, we must exercise additional caution before accessing any Impermanence options.
 - All related components are now conveniently located in the feature's directory, such as `programs/gnome`. This feature concept simplifies debugging and maintaining code consistency significantly. Each feature directory contains all the necessary definitions and settings related to that feature.
 - Features can be used on both Linux and MacOS, facilitating code sharing. For instance, `basicPackages` is shared between the two platforms. This separation is achieved through separate modules, eliminating the need for intricate conditional logic. The usage remains simple, as importing the feature automatically selects the appropriate code.
 - Although this example showcases a sophisticated directory structure, there's no risk of import errors during refactoring. By employing the Dendritic Pattern, we eliminate the need for manual maintenance of numerous scattered `default.nix` files with lengthy relative file paths.
