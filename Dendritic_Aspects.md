@@ -4,6 +4,8 @@ With the Dendritic Pattern, everything is built out of ***features***, but it do
 
 While creating my own features, I noticed that their construction and usage differ, yet certain recurring patterns emerged. In the following chapter, I'll demonstrate the application of the Dendritic Pattern for recurring design scenarios. Since this guide is based on using the Flake Parts `flake.modules`, we'll define the patterns for use of `aspects`.
 
+Some aspect patterns you'll likely use frequently in your own code right away. Others may seem overengineered, but they address a specific problem and could be used in more complex setups in the future.
+
 The abstract design concepts will be explained with examples in code snippets that focus on a specific aspect. These examples demonstrate how each pattern can be **designed and structured**, emphasizing *code structure*. To minimize distractions, the configuration parts for each `aspect` (e.g., how a desktop manager like `gnome` is configured) are kept minimal, merely indicating their location and not complete for real-world usage. The provided examples should just help you understand the structural pattern and effortlessly identify similar use cases within your code. The same applies to the [Comprehensive Example](Acknowledgement_and_additional_information#comprehensive-example) chapter.
 
 > [!NOTE]
@@ -166,6 +168,53 @@ Take a look at the `inheritance aspect` for the feature *system-desktop*, which 
     ];
   };
 }
+```
+
+## ***Conditional Aspect***
+
+<ins>**Use Case:**</ins>
+
+We want certain aspect parts to be conditional.
+
+---
+ 
+<ins>**Implications on Module Structure:**</ins>
+
+The `conditional aspect` has no direct connection to other modules, although in some cases, it may indirectly refer to their attribute settings.
+
+---
+ 
+<ins>**What we need to do:**</ins>
+
+We create a module for `flake.modules.<class>.<conditional aspect>` and use `lib.mkIf` to merge conditional parts.
+
+---
+ 
+<ins>**Example:**</ins>
+
+The `conditional aspect` is particularly useful for homeManager modules that need to be used in a NixOS and Nix-Darwin environment. Here's an example:
+
+```nix
+  flake.modules.homeManager.office =
+    {
+      pkgs,
+      ...
+    }:
+    {
+
+      # settings for all systems
+
+    }
+    // lib.mkIf (pkgs.stdenv.isLinux) {
+
+      # NixOS settings
+
+    }
+    // lib.mkIf (pkgs.stdenv.isDarwin) {
+
+      # Nix-Darwin settings
+      
+    };
 ```
 
 ## ***Collector Aspect***

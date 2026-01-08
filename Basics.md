@@ -117,7 +117,7 @@ flake.modules.<module class>.<aspect name> =
   
 In most cases, the `aspect` name is the same as our feature name and can be used interchangeably. However, there are exceptions to this rule. When a feature contains multiple `aspect` definitions, I'll comment on that later.
 
-Every `flake.modules` definition has a configuration context, known as the `<module class>`, which serves as the code's reference point. The most commonly used module classes are `nixos`, `darwin`, and `homeManager`, and these are also demonstrated in the examples. Of course, the same principle applies if you use other class types, such as `nixDroid` or `nixVim`.
+Every `flake.modules` definition has a configuration context, known as the `<module class>`, which serves as the code's reference point. The most commonly used module classes are `nixos`, `darwin`, and `homeManager`, and these are also demonstrated in the examples. Of course, the same principle applies if you use other class types, such as `nixOnDroid` or `nixvim`.
 
 `flake.modules.<module class>.<aspect>`s and features are structurally related in the following way:
 - One feature can define multiple `aspects`, especially for different module classes.

@@ -12,6 +12,7 @@
 - [***Simple Aspect***](Dendritic_Aspects#simple-aspect)
 - [***Multi Context Aspect***](Dendritic_Aspects#multi-context-aspect)
 - [***Inheritence Aspect***](Dendritic_Aspects#inheritence-aspect)
+- [***Conditional Aspect***](Dendritic_Aspects#conditional-aspect)
 - [***Collector Aspect***](Dendritic_Aspects#collector-aspect)
 - [***Constants Aspect***](Dendritic_Aspects#constants-aspect)
 - [***DRY Aspect***](Dendritic_Aspects#dry-aspect)

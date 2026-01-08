@@ -11,7 +11,7 @@
 
 <h3 align="center"> A guide on how to structure your Nix code with Flake Parts using the Dendritic Pattern </h3>
 <p align="center">
-  <img src="line2.png" width="600" height="5" />
+  <img src="line.png" width="600" height="5" />
 </p>
 
 # Contents
@@ -27,6 +27,7 @@
   - [***Simple Aspect***](Dendritic_Aspects#simple-aspect)
   - [***Multi Context Aspect***](Dendritic_Aspects#multi-context-aspect)
   - [***Inheritence Aspect***](Dendritic_Aspects#inheritence-aspect)
+  - [***Conditional Aspect***](Dendritic_Aspects#conditional-aspect)
   - [***Collector Aspect***](Dendritic_Aspects#collector-aspect)
   - [***Constants Aspect***](Dendritic_Aspects#constants-aspect)
   - [***DRY Aspect***](Dendritic_Aspects#dry-aspect)
