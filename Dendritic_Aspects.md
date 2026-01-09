@@ -292,7 +292,7 @@ For each host feature using Synching we add the `collector aspect` *syncthing* c
 
  We create a new `constants aspect` to define and set the self-created options.
  We utilize the `generic` class to ensure that the module can be used in various configuration contexts.
- The `constants aspect` must be included in all configuration contexts, usually at a high-level feature, such as "defaults".
+ The `constants aspect` must be included in all configuration contexts, usually at a high-level feature, such as "default".
 
 >[!TIP]
 >You can have only one `constants aspect` in your entire setup, such as for fixed meta constants. For more complex setups, remember that you can leverage the full flexibility of the module system, including the ability to use multiple modules for variants and using inheritance.
@@ -326,18 +326,18 @@ In our example, we define constants that we intend to use across all our hosts:
     };
 }
 ```
-We include the `constants aspect` in all our class types for our standard system `system-essential`, ensuring their availability across the board:
+We include the `constants aspect` in all our class types for our standard system `system-default`, ensuring their availability across the board:
 ```nix
 {
-  flake.modules.nixos.system-essential = {
+  flake.modules.nixos.system-default = {
     imports = [ inputs.self.modules.generic.systemConstants ];
   };
 
-  flake.modules.darwin.system-essential = {
+  flake.modules.darwin.system-default = {
     imports = [ inputs.self.modules.generic.systemConstants ];
   };
 
-  flake.modules.homeManager.system-essential = {
+  flake.modules.homeManager.system-default = {
     imports = [ inputs.self.modules.generic.systemConstants ];
   };
 }
