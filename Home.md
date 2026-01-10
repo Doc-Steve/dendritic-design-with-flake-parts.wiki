@@ -41,7 +41,7 @@
   - [Optional libraries](Acknowledgement_and_additional_information#optional-libraries)
   - [Reference repositories utilizing the Dendritic Pattern](Acknowledgement_and_additional_information#reference-repositories-utilizing-the-dendritic-pattern)
 
-- [Frequently Asked Questions](FAQ.md)
+- [Frequently Asked Questions](FAQ)
   - [What is it? Why should I care?](FAQ#what-is-it-why-should-i-care)
   - [What are the advantages?](FAQ#what-are-the-advantages)
   - [Why is the definition of the Dendritic Pattern so complicated? What if I don't understand everything?](FAQ#why-is-the-definition-of-the-dendritic-pattern-so-complicated-what-if-i-dont-understand-everything)

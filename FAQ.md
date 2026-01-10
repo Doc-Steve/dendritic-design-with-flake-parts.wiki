@@ -26,13 +26,15 @@
 **Quote from [Wikipedia](https://en.wikipedia.org/wiki/Software_design_pattern)** 
 >A <ins>software design pattern</ins> describes a reusable solution to a commonly needed behavior in software. A design pattern is not a rigid structure to be copied directly into source code. Rather, it is a description of and a template for solving a particular type of problem that can be used in many different contexts, including different programming languages and computing platforms. Design patterns can be viewed as formalized best practices that the programmer may use to solve common problems when designing software.
 
-In essence, it defines a _way of doing_ things. It is not a NIX library nor a framework.
+In essence, it defines a _way of doing_ things. It is not a Nix library nor a framework.
 
 The pattern contains two main principles:
-- Top-level modules: everything is constructed from top-level modules, which define lower-level modules.
-- Features: code is bundled into features, which serve as the building blocks for structuring the code.
+- Top-level modules: Everything is constructed using a single type of modules, the top-level modules, which then define lower-level modules.
+- Features: Code is bundled into features, which serve as the building blocks for structuring the code.
 
 It's perfectly acceptable if you don't grasp the meaning of this immediately. A more detailed explanation is necessary (see the [guide](Home#contents) ). However, once you comprehend these two principles, the application of the pattern in your code becomes effortless. It's simply that you approach things differently now.
+
+You could describe the change as introducing a new programming paradigm, similar to introducing something like object orientation in other programming languages. To clarify, Dendritic Pattern is NOT object orientation for Nix (although some aspects may seem similar), but you can compare the outcomes: can you achieve the same results without it? Yes, you can. Does it alter your coding approach, and do you gain certain advantages for specific scenarios? Yes, you will. 
 
 The Dendritic Pattern's strength lies in its use of very simple and generic rules that yield several significant benefits when adhered to. These benefits are implicit and naturally arise from using the pattern; you don't have to take any additional actions. Utilizing the pattern simplifies many design challenges that you may have encountered before.
 

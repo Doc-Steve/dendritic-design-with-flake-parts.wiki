@@ -27,6 +27,8 @@ and you'll often find implementations that can be used for a Dendritic setup.
 
 [Flake Parts 'flake.modules'](https://flake.parts/options/flake-parts-modules.html)
 
+[Break Your Flake Into Parts | Best Modular Flake Framework - Vimjoyer (YouTube)](https://www.youtube.com/watch?v=kvprcW6QMIE)
+
 ## Optional libraries
 
 [vic/import-tree](https://github.com/vic/import-tree) 
