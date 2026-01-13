@@ -25,7 +25,7 @@ The comprehensive example has this structure:
     │       ├── 'home-manager [ND]'
     │       ├── 'homebrew [D]'
     │       ├── 'impermanence [N]'
-    │       ├── 'packages-by-name [G]'
+    │       ├── 'pkgs-by-name [G]'
     │       └── 'secrets [NDnd]'
     ├── programs
     │   ├── 'browser [nd]'
