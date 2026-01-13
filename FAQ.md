@@ -34,7 +34,7 @@ The pattern contains two main principles:
 
 It's perfectly acceptable if you don't grasp the meaning of this immediately. A more detailed explanation is necessary (see the [guide](Home#contents) ). However, once you comprehend these two principles, the application of the pattern in your code becomes effortless. It's simply that you approach things differently now.
 
-You could describe the change as introducing a new programming paradigm, similar to introducing something like object orientation in other programming languages. To clarify, Dendritic Pattern is NOT object orientation for Nix (although some aspects may seem similar), but you can compare the outcomes: can you achieve the same results without it? Yes, you can. Does it alter your coding approach, and do you gain certain advantages for specific scenarios? Yes, you will. 
+You could describe the change as introducing a new programming paradigm, similar to introducing something like object orientation in other programming languages. To clarify, Dendritic Pattern is ***NOT*** object orientation for Nix (although some aspects may seem similar), but you can compare the outcomes: can you achieve the same results without it? Yes, you can. Does it alter your coding approach, and do you gain certain advantages for specific scenarios? Yes, you will. 
 
 The Dendritic Pattern's strength lies in its use of very simple and generic rules that yield several significant benefits when adhered to. These benefits are implicit and naturally arise from using the pattern; you don't have to take any additional actions. Utilizing the pattern simplifies many design challenges that you may have encountered before.
 
@@ -133,7 +133,7 @@ Using top-level modules is a key factor in the advantages of the Dendritic Patte
 
 ## Should I use Flake-Parts and what are the alternatives?
 
-At the moment, Flake-Parts is probably the most widely used tool or framework for generating a Dendritic setup. Especially as a beginner, it's a safe choice. Most examples and reference repositories are based on it. It has a large user base; a current search on GitHub showed over 14,000 `flakes.nix` files using it as an import.
+At the moment, Flake-Parts is probably the most widely used tool or framework for generating a Dendritic setup. Especially as a beginner, it's a safe choice. Most examples and reference repositories are based on it. It has a large user base; a current search on GitHub showed over 14,000 `flakes.nix` files using it.
 
 If you're looking for a non-flake toolset, you should definitely check out [vic/dendritic-unflake](https://github.com/vic/dendritic-unflake).
 

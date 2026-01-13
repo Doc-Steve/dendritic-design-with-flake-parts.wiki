@@ -188,6 +188,9 @@ The `conditional aspect` has no direct connection to other modules, although in 
 
 We create a module for `flake.modules.<class>.<conditional aspect>` and use `lib.mkIf` to merge conditional parts.
 
+>[!WARNING]
+>You must use `lib.mkMerge` instead of `//` when merging the different parts together.
+
 ---
  
 <ins>**Example:**</ins>
@@ -198,23 +201,30 @@ The `conditional aspect` is particularly useful for homeManager modules that nee
   flake.modules.homeManager.office =
     {
       pkgs,
+      lib,
       ...
     }:
-    {
+    lib.mkMerge [
+      {
+        home.packages = with pkgs; [
+          notesnook
+        ];
+        # settings for all systems
+      }
+      (lib.mkIf (pkgs.stdenv.isLinux) {
+        home.packages = with pkgs; [
+          libreoffice-qt6
+        ];
+        # NixOS settings
+      })
+      (lib.mkIf (pkgs.stdenv.isDarwin) {
+        home.packages = with pkgs; [
+          libreoffice-bin
+        ];
+        # Nix-Darwin settings
+      })
+    ];
 
-      # settings for all systems
-
-    }
-    // lib.mkIf (pkgs.stdenv.isLinux) {
-
-      # NixOS settings
-
-    }
-    // lib.mkIf (pkgs.stdenv.isDarwin) {
-
-      # Nix-Darwin settings
-      
-    };
 ```
 
 ## ***Collector Aspect***
