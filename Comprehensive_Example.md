@@ -25,6 +25,7 @@ The comprehensive example has this structure:
     │       ├── 'home-manager [ND]'
     │       ├── 'homebrew [D]'
     │       ├── 'impermanence [N]'
+    │       ├── 'packages-by-name [G]'
     │       └── 'secrets [NDnd]'
     ├── programs
     │   ├── 'browser [nd]'
@@ -71,6 +72,7 @@ Let's have a look at some details:
 - Features are grouped into obvious directories such as `users`, `hosts`, `services`, and `system/settings` for better organization. Keep in mind that this grouping is merely an example and does not affect the functionality of the features. You can also add other directories and create sub-structures for specific categories like `gaming`, `desktop-managers`, and so on.
 - To navigate and manipulate features as desired, relative paths are employed. For instance, refer to the example `nix/tools/secrets`.
 - The `system/system types` directory contains features for defining the basic environment, which will be used for all hosts and users. It's a best practice to have some kind of `default` feature. In such a feature, you typically set very low-level system defaults and ensure that all widely used Nix tools in your setup (e.g., home-manager, impermanence, homebrew) are configured. I went overboard and created different system types, creating a hierarchy to define first the bare minimum settings, then the default with essential Nix tools, then CLI settings, and finally desktop settings. This is an example of using inheritance. It's utilized for hosts and users (e.g., `eve` is a system-cli only user!) that use different system types.
+- An example of Nix code we want to store outside of our `modules` system can be found in the `packages` directory, which is utilized by the `pkgs-by-name` tool to demonstrate a local package `cowsay`. 
 - Creating a new host or user just requires only a few lines of code. The modules automatically match and work as intended across all environments. No extra effort is required to select the necessary code from the comprehensive feature library. See usage of the same feature 'bob' in the `linux-desktop` and on the `macbook`.
 - The user `bob` is created using the `user factory aspect function`, which is located in the `factory` directory. The `factory aspect function` files include documentation in their names, which also lists the `<classes>` of the aspects they create.
 - The `homeserver` utilizes the `DRY aspects` for its network interface in `network.nix`, which are defined in `system/network`.
