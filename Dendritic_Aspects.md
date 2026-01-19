@@ -452,7 +452,14 @@ On our server, we assign the network interface settings for `subnet-A` and anoth
  
 <ins>**What we need to do:**</ins>
 
- We define a `factory aspect function` as a template that generates `flake.modules` based on the provided parameters as attributes. Within the `factory aspect function`, multiple `factory aspects` can be defined, such as for different  `<classes>`. The `factory aspect function` is then stored in a library, making it accessible for use in various features.
+ We define a `factory aspect function` as a template that generates `modules` based on the provided parameters as attributes. This `factory aspect function` is then stored in a library, making it accessible for use in various features.
+ 
+ There are two variants:
+1. Within the `factory aspect function`, multiple named `factory aspects` can be defined, such as for different `<classes>`. The output of the `factory aspect function` is a `flake.modules` attribute set. Here, we define new named `aspects` with dynamic names or extend the definitions of existing aspects when static `aspect` names are used.
+2. The `factory aspect function` defines a module for a specific aspect `<class>`. The result is an anonymous module that can be used in `imports` or assigned directly to a named `flake.modules.<class>.<aspect>`.
+
+>[!TIP]
+> To enhance the readability of a `factory aspect function`, you can utilize an attribute set as a parameter. This eliminates the need to remember all parameters and their sequence. The usage of the function in features changes from `self.factory.myfunction parameter1 parameter2` to `self.factory.myfunction { option1=parameter1; option2=parameter2 }`.
  
 ---
 
@@ -510,6 +517,56 @@ For the feature `bob`, we create the `instance aspects` using the `user factory 
 
 >[!WARNING]
 >You must use `lib.mkMerge` instead of `//` to add customization. Otherwise, the attribute sets won't be recursively merged, and the attributes of the set produced by the function will be overwritten. Or just put the customizations like with any other aspect splitting into a second file. This works fine, too.
+
+The variant that uses anonymous modules for a specific `class` appears as follows:
+
+```nix
+{
+  config.flake.factory.mount-cifs-nixos =
+    {
+      host,
+      resource,
+      destination,
+      credentialspath,
+      UID,
+      GID,
+    }:
+    {
+      config,
+      lib,
+      ...
+    }:
+    {
+      fileSystems."${destination}" = {
+        # creating the mount
+      };
+    };
+}
+```
+
+It will then be used in imports for hosts:
+
+```nix
+  flake.modules.nixos.linux-desktop =
+    { lib, config, ... }:
+    {
+      imports =
+        with inputs.self.modules.nixos;
+        with inputs.self.factory;
+        [
+          (mount-cifs-nixos {
+            host = "home-server.lan";
+            resource = "home";
+            destination = "/home/users/bob/homeserver";
+            credentialspath = "${config.age.secrets."homeserver-cred".path}";
+            UID = "bob";
+            GID = "users";
+          })
+          # ...
+        ];
+      # ...
+}
+```
 
 ## Applying and Selecting Aspect Patterns
  

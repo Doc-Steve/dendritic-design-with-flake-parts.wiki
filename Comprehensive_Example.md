@@ -8,7 +8,8 @@ The comprehensive example has this structure:
 ├── flake.nix
 └── modules
     ├── factory
-    │   └── 'user [ND]'
+    │   ├── 'user [ND]'
+    │   └── 'mount-cifs-nixos [N]'
     ├── hosts
     │   ├── 'homeserver [N]'
     │   │   ├── services
@@ -74,7 +75,7 @@ Let's have a look at some details:
 - The `system/system types` directory contains features for defining the basic environment, which will be used for all hosts and users. It's a best practice to have some kind of `default` feature. In such a feature, you typically set very low-level system defaults and ensure that all widely used Nix tools in your setup (e.g., home-manager, impermanence, homebrew) are configured. I went overboard and created different system types, creating a hierarchy to define first the bare minimum settings, then the default with essential Nix tools, then CLI settings, and finally desktop settings. This is an example of using inheritance. It's utilized for hosts and users (e.g., `eve` is a system-cli only user!) that use different system types.
 - An example of Nix code we want to store outside of our `modules` system can be found in the `packages` directory, which is utilized by the `pkgs-by-name` tool to demonstrate a local package `cowsay`. 
 - Creating a new host or user just requires only a few lines of code. The modules automatically match and work as intended across all environments. No extra effort is required to select the necessary code from the comprehensive feature library. See usage of the same feature 'bob' in the `linux-desktop` and on the `macbook`.
-- The user `bob` is created using the `user factory aspect function`, which is located in the `factory` directory. The `factory aspect function` files include documentation in their names, which also lists the `<classes>` of the aspects they create.
+- The user `bob` is created using the `user factory aspect function`, which is located in the `factory` directory. Additionally, `bob` utilizes a `factory aspect` to link his `cifs-share` at `linux-desktop`. The `factory aspect function` files are accompanied by documentation in their names, which also provides information about the `<classes>` of the aspects they are used for.
 - The `homeserver` utilizes the `DRY aspects` for its network interface in `network.nix`, which are defined in `system/network`.
 - Integrating a new Nix library becomes a breeze, as demonstrated in the `nix/tools` examples. Generate the feature, define all necessary parameters, and seamlessly insert it into the default classes. This approach eliminates the need for modifications to an increasingly complex and fragile `flake.nix` and other module files. Our `flake.nix` is automatically generated from our features and primarily consists of input definitions and a single line to import all feature modules.
 - Sometimes, special effort is needed for Nix tools that are only compatible with a specific environment, like the `Impermanence` tool, which is only available on NixOS. Since Impermanence options are utilized in the code of numerous Home-Manager modules, and we intend to reuse the same code for Darwin, we must exercise additional caution before accessing any Impermanence options.
