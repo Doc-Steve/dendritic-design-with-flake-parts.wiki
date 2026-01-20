@@ -455,8 +455,8 @@ On our server, we assign the network interface settings for `subnet-A` and anoth
  We define a `factory aspect function` as a template that generates `modules` based on the provided parameters as attributes. This `factory aspect function` is then stored in a library, making it accessible for use in various features.
  
  There are two variants:
-1. Within the `factory aspect function`, multiple named `factory aspects` can be defined, such as for different `<classes>`. The output of the `factory aspect function` is a `flake.modules` attribute set. Here, we define new named `aspects` with dynamic names or extend the definitions of existing aspects when static `aspect` names are used.
-2. The `factory aspect function` defines a module for a specific aspect `<class>`. The result is an anonymous module that can be used in `imports` or assigned directly to a named `flake.modules.<class>.<aspect>`.
+1. Within the `factory aspect function`, multiple named `factory aspects` can be defined, including aspects for different `<classes>`. The output of the `factory aspect function` is a `flake.modules` attribute set. Here, we define new named `aspects` with dynamic names or extend the definitions of existing aspects when static `aspect` names are used. Dynamic names with fixed pre/post-fixes allow us to create dynamic variants of modules that can be used in various situations, such as `flake.modules.<class>.<name>-variant1`.
+3. The `factory aspect function` defines a module for a specific aspect `<class>`. The result is an anonymous module that can be used in `imports` or assigned directly to a named `flake.modules.<class>.<aspect>`.
 
 >[!TIP]
 > To enhance the readability of a `factory aspect function`, you can utilize an attribute set as a parameter. This eliminates the need to remember all parameters and their sequence. The usage of the function in features changes from `self.factory.myfunction parameter1 parameter2` to `self.factory.myfunction { option1=parameter1; option2=parameter2 }`.
