@@ -315,6 +315,9 @@ For each host feature using Synching we add the `collector aspect` *syncthing* c
 >1. a value with a "let ... in" statement (in one file), which is then used for `aspects` of different class types or 
 >2. an option directly in the feature module (`<flake class>`) with `options.<optionName>`. This option can be referenced with `inputs.self.<optionName>` inside your code bridging the gap between the internal options of different module classes.
 
+>[!TIP]
+>Your "constants" don't have to be real constants at all times: You can also use this pattern to share functions in the same way. In that case, the `constants aspect` will become a `library aspect`.
+
 ---
 
 <ins>**Example:**</ins>
