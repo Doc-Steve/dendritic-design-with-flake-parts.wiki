@@ -30,7 +30,7 @@
 
 [Frequently Asked Questions](FAQ)
 - [What is it? Why should I care?](FAQ#what-is-it-why-should-i-care)
-- [What are the advantages?](FAQ#what-are-the-advantages)
+- [What are the advantages/drawbacks?](#what-are-the-advantagesdrawbacks)
 - [Why is the definition of the Dendritic Pattern so complicated? What if I don't understand everything?](FAQ#why-is-the-definition-of-the-dendritic-pattern-so-complicated-what-if-i-dont-understand-everything)
 - [Is Flake-Parts the Dendritic Pattern? Why use two names?](FAQ#is-flake-parts-the-dendritic-pattern-why-use-two-names)
 - [Should I start  my config design with the Dendritic Pattern? Is a migration worth it?](FAQ#should-i-start--my-config-design-with-the-dendritic-pattern-is-a-migration-worth-it)
@@ -40,3 +40,4 @@
 - [I already use modules, why should I put an abstraction layer on top?](FAQ#i-already-use-modules-why-should-i-put-an-abstraction-layer-on-top)
 - [Should I use Flake-Parts and what are the alternatives?](FAQ#should-i-use-flake-parts-and-what-are-the-alternatives)
 - [Is it mandatory for me to learn all the `Aspect` patterns mentioned in the guide?](FAQ#is-it-mandatory-for-me-to-learn-all-the-aspect-patterns-mentioned-in-the-guide)
+- [Why is the `flake.nix` so empty?](#why-is-the-flakenix-so-empty)

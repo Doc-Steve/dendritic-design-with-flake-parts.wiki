@@ -5,7 +5,7 @@
 </p>
 
 - [What is it? Why should I care?](#what-is-it-why-should-i-care)
-- [What are the advantages?](#what-are-the-advantages)
+- [What are the advantages/drawbacks?](#what-are-the-advantagesdrawbacks)
 - [Why is the definition of the Dendritic Pattern so complicated? What if I don't understand everything?](#why-is-the-definition-of-the-dendritic-pattern-so-complicated-what-if-i-dont-understand-everything)
 - [Is Flake-Parts the Dendritic Pattern? Why use two names?](#is-flake-parts-the-dendritic-pattern-why-use-two-names)
 - [Should I start  my config design with the Dendritic Pattern? Is a migration worth it?](#should-i-start--my-config-design-with-the-dendritic-pattern-is-a-migration-worth-it)
@@ -15,6 +15,7 @@
 - [I already use modules, why should I put an abstraction layer on top?](#i-already-use-modules-why-should-i-put-an-abstraction-layer-on-top)
 - [Should I use Flake-Parts and what are the alternatives?](#should-i-use-flake-parts-and-what-are-the-alternatives)
 - [Is it mandatory for me to learn all the `Aspect` patterns mentioned in the guide?](#is-it-mandatory-for-me-to-learn-all-the-aspect-patterns-mentioned-in-the-guide)
+- [Why is the `flake.nix` so empty?](#why-is-the-flakenix-so-empty)
 
 ---
 
@@ -40,7 +41,7 @@ The Dendritic Pattern's strength lies in its use of very simple and generic rule
 
 While you may need to invest time initially (for learning new concepts and refactoring your existing code), the long-term benefits will, in most cases, outweigh the effort.
 
-## What are the advantages?
+## What are the advantages/drawbacks?
 
 When you design your code based on the Dendritic Pattern, you'll enjoy several key advantages, in no particular order:
 
@@ -79,6 +80,17 @@ Of course, Dendritic Design isn't the sole method for designing your code. Other
 
 If you like to look into more (technical) details about the advantages, you can use this [Dendritic Nix Summary by Vic](https://vic.github.io/dendrix/Dendritic.html).
 
+Using the Dendritic Design comes with a drawback: to use it conveniently, you typically rely on an external library that provides basic functionality for handling the abstraction part with "top-level modules".
+
+The dependency on that specific tool has several implications:
+- Reuse is now limited to that particular ecosystem of this tool.
+- There's a risk of the tool development being canceled.
+- If you want to use code that wasn't created for this ecosystem, you have to integrate it first.
+
+These are valid points and should play a significant role in selecting the right framework to use. This is not only a decision you have to make when starting to use the Dendritic Design but **every time** you decide to use any library or tool, and is applicable for tools like Home-Manager etc.
+
+It's always a trade-off between the benefits gained and the potential drawbacks. This guide focuses on using the Dendritic Pattern with the flake-parts framework, which minimizes these drawbacks. See the chapter [Should I use Flake-Parts and what are the alternatives?](#should-i-use-flake-parts-and-what-are-the-alternatives) for the reasons behind its selection.
+
 ## Why is the definition of the Dendritic Pattern so complicated? What if I don't understand everything?
 
 The Dendritic Pattern is intentionally very generic. It defines a design pattern on a very abstract level, making it independent of the tools / frameworks used and the specific area of application (e.g., flake, non-flake).
@@ -103,13 +115,14 @@ To answer these questions, it's best to consider different scenarios.
 2. If you're an experienced user and starting a new configuration from scratch, there are very few arguments against using the Dendritic Design from the start. However, you can also use a specific configuration tool that you're **very confident** will meet your needs and skip the Dendritic Design.
 3. If you're an experienced user with a complex and unstable setup, you've likely navigated yourself through many redesigns to a point where code changes become increasingly time-consuming, and structural changes would require a redesign anyway. In this situation, the Dendritic Pattern is a no-brainer. In most cases, it will be the silver bullet you've been searching for.
 4. If you're a very experienced user with a complex and stable setup, you may have already addressed many of the advantages of the Dendritic Design with your elaborate setup. This is especially true if you're an intensive user of flake-parts and have other design principles like "roles" in place. Going "all-in" and converting everything to top-level modules and features may be worth the effort to consistently reap the benefits. However, this is a trade-off. If you're happy with your current setup, there's nothing wrong with sticking with it. Keep the Dendritic Design in your drawer for a rainy day when you can test it out and see if it can solve your problem.
+   
 ## Is it only useful for cross-platform development, or is there more to it?
 
 The Dendritic Design offers numerous advantages when implemented. The impact of these benefits can vary depending on the specific use case.
 
 It excels in multi-platform environments, particularly when combining two or more of NixOS, Nix-Darwin, Home-Manager for systems, or Home-Manager standalone. This is often the point where complexity increases significantly, making the current code base difficult to manage, debug, or extend.
 
-However, the Dendritic Design can also be beneficial in other use cases, such as gaming setups and desktop ricing. While it may not provide specific advantages for configuring these areas, it helps modularize code for better combination, reuse, and exchange with others working on the same configuration. For example, the Dendrix community-driven distribution of Dendritic Nix configurations, available on this site from @vic [Dendrix - community-driven distribution of Dendritic Nix configurations.](https://dendrix.oeiuwq.com/), offers a collection of shared Dendritic code and more information on this topic.
+However, the Dendritic Design can also be beneficial in other use cases, such as gaming setups and desktop ricing. While it may not provide specific advantages for configuring these areas, it helps modularize code for better combination, reuse, and exchange with others working on the same configuration. For example, the Dendrix community-driven distribution of Dendritic Nix configurations, available on this site from @vic [Dendrix - community-driven distribution of Dendritic Nix configurations.](https://dendrix.oeiuwq.com/), offers a collection of shared Dendritic code and more information on this topic. Of course, the shared code is limited to the specific ecosystem used (in this case, flake-parts). It's also worth noting that the `flake.nix` file is no longer the best place to find an overview of a project's outputs; see the chapter for more information.
 
 Many of the benefits of the Dendritic Design are use-case independent. For instance, it leads to a clutter-free flake.nix file, simplifies file (re-)organization, and enhances code modularity. These advantages might be enough to consider adopting the Dendritic Design pattern, particularly when starting a configuration from scratch.
 
@@ -133,7 +146,7 @@ Using top-level modules is a key factor in the advantages of the Dendritic Patte
 
 ## Should I use Flake-Parts and what are the alternatives?
 
-At the moment, Flake-Parts is probably the most widely used tool or framework for generating a Dendritic setup. Especially as a beginner, it's a safe choice. Most examples and reference repositories are based on it. It has a large user base; a current search on GitHub showed over 14,000 `flakes.nix` files using it.
+At the moment, Flake-Parts is probably the most widely used tool or framework for generating a Dendritic setup. Especially as a beginner, it's a safe choice. Most examples and reference repositories are based on it. It has a large user base; a current search on GitHub showed over 14,000 `flakes.nix` files using it. Even if the specific implementation doesn't rely on a Dendritic Design, the modules operate within the same ecosystem and can be reused or serve as inspiration. The flake-parts framework is intentionally designed to be extremely lightweight, minimizing the risk of introducing additional dependencies. Of course, you can extend its functionality by incorporating additional libraries, but this is entirely optional.
 
 If you're looking for a non-flake toolset, you should definitely check out [vic/dendritic-unflake](https://github.com/vic/dendritic-unflake).
 
@@ -148,3 +161,12 @@ Some examples:
 The `Aspect` patterns provided in the guide are meant to inspire you and serve as a template for similar situations.
 
 Of course, they are not mandatory in any way to utilize the Dendritic Pattern.
+
+## Why is the `flake.nix` so empty?
+ 
+One of the primary advantages of the Dendritic Design with flake-parts is the decluttering of the `flake.nix` file. Logic code and outputs are moved into modules, leaving the `flake.nix` file with its core functionality.
+
+The `flake.nix` file is reduced to its essential features, as outlined in the [Wiki](https://wiki.nixos.org/wiki/Flakes):
+> Nix flakes [...] provide a consistent structure for Nix projects, enable pinning specific versions of each dependency, and facilitate sharing these dependencies through lock files. Overall, they enhance the convenience of writing reproducible Nix expressions.
+
+Moving output definitions out of the `flake.nix` file and into a module also means that you won't get an overview of the code by simply looking at the `flake.nix` file anymore. If you intend to share your code, it's crucial to make sure that users are aware of the location of the reusable outputs. In such cases, file name conventions, especially those that use semantic directory structures as documentation, become even more important.
