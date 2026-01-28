@@ -146,6 +146,22 @@ Using top-level modules is a key factor in the advantages of the Dendritic Patte
 
 ## Should I use Flake-Parts and what are the alternatives?
 
+When implementing the Dendritic Pattern, you must first meet a technical prerequisite: standardize all your different module classes and embed them into "top-level"-modules.
+
+Many people, rightly so, are cautious when they have to change their coding library setup. However, if you want to use Dendritic Design, you must implement some basic functionality, and there are several approaches to consider.
+
+- Create your own implementation of some helper functions that accomplish the task.
+  - Pros: No dependencies, total freedom.
+  - Cons: Not for beginners, and you create an "island" because your code will only work with your library.
+
+- Use an established library or framework that offers the needed functionality.
+  - Pros: Convenient and easy, and you have a large user base with other configurations to share with.
+  - Cons: You add a dependency, your code only works in this "ecosystem".
+
+- Wait until the needed functionality is part of standard NixOS options and its lib.
+  - Pros: Standardized, maximum portable code, and no dependency.
+  - Cons: You cannot start before this becomes available (if ever).
+
 At the moment, Flake-Parts is probably the most widely used tool or framework for generating a Dendritic setup. Especially as a beginner, it's a safe choice. Most examples and reference repositories are based on it. It has a large user base; a current search on GitHub showed over 14,000 `flakes.nix` files using it. Even if the specific implementation doesn't rely on a Dendritic Design, the modules operate within the same ecosystem and can be reused or serve as inspiration. The flake-parts framework is intentionally designed to be extremely lightweight, minimizing the risk of introducing additional dependencies. Of course, you can extend its functionality by incorporating additional libraries, but this is entirely optional.
 
 If you're looking for a non-flake toolset, you should definitely check out [vic/dendritic-unflake](https://github.com/vic/dendritic-unflake).
