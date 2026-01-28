@@ -21,6 +21,8 @@ and you'll often find implementations that can be used for a Dendritic setup.
 
 [Flipping the Configuration Matrix](https://not-a-number.io/2025/refactoring-my-infrastructure-as-code-configurations/#flipping-the-configuration-matrix)
 
+[Elevate Your Nix Config With Dendritic Pattern - Vimjoyer (YouTube)](https://www.youtube.com/watch?v=-TRbzkw6Hjs)
+
 ## Flake-Parts
 
 [Flake Parts Framework](https://flake.parts)
