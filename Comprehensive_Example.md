@@ -1,6 +1,6 @@
 # Comprehensive Example
 
-The power of the new structure with the **Dendritic Pattern** becomes evident when you consider how simplified many aspects of the configuration and code maintenance have become. Here's the source of a [comprehensive example](/modules) to demonstrate all previous concepts in a real-world usage for you to explore.
+The power of the new structure with the **Dendritic Pattern** becomes evident when you consider how simplified many aspects of the configuration and code maintenance have become. Here's the source of a [comprehensive example](https://github.com/Doc-Steve/dendritic-design-with-flake-parts/tree/main) to demonstrate all previous concepts in a real-world usage for you to explore.
 
 The comprehensive example has this structure:
 
