@@ -61,7 +61,7 @@ When you design your code based on the Dendritic Pattern, you'll enjoy several k
 	- Features consolidate everything in one place, simplifying code reuse in other projects.
 	- Standardization allows for easier code exchange, and files become self-documenting for those familiar with the conventions.
 - **Improved Bug Fixing:**
-	- The Dendritic Pattern enforces consolidation, eliminating the search in scattered code pieces that may brake.
+	- The Dendritic Pattern enforces consolidation, eliminating the search in scattered code pieces that may break.
 - **Freedom of File (Re-)Organization:**
 	- Changing file names or paths doesn't break the code.
 	- Automatic importing eliminates the need for complex relative input paths in `default.nix` files.
