@@ -15,7 +15,7 @@ and you'll often find implementations that can be used for a Dendritic setup.
 
 ## Dendritic Pattern
 
-[vic/Dendritic Nix](https://vic.github.io/dendrix/Dendritic.html)
+[vic/Dendritic Nix](https://dendrix.denful.dev/Dendritic.html)
 
 [Dendritic Pattern](https://github.com/mightyiam/dendritic)
 

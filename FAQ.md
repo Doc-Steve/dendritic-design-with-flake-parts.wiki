@@ -78,7 +78,7 @@ It may seem like an exaggeration to claim that two simple design principles will
 
 Of course, Dendritic Design isn't the sole method for designing your code. Other patterns and solutions for single problems exist. Therefore, you may have already achieved a subset (or all) of the advantages mentioned above in your existing setup using your own solutions. The Dendritic Pattern stands out because it is simple yet incredibly powerful.
 
-If you like to look into more (technical) details about the advantages, you can use this [Dendritic Nix Summary by Vic](https://vic.github.io/dendrix/Dendritic.html).
+If you like to look into more (technical) details about the advantages, you can use this [Dendritic Nix Summary by Vic](https://dendrix.denful.dev/Dendritic.html).
 
 Using the Dendritic Design comes with a drawback: to use it conveniently, you typically rely on an external library that provides basic functionality for handling the abstraction part with "top-level modules".
 
